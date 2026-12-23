@@ -21,6 +21,9 @@ legacy_product_codes = [
 ]
 extra_locales = { esu-US = "esu" }
 
+[package]
+license = "AGPL-3.0-only"
+
 [package.speller]
 name = "Central Yupik"
 version = "0.1.1"
